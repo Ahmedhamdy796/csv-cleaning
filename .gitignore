@@ -1,0 +1,5 @@
+__pycache__/
+data/raw_fake_data.csv
+data/cleaned_fake_data.csv
+.venv/
+.env
