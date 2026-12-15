@@ -32,7 +32,7 @@ The `main.py` script performs the following cleaning steps:
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/faker-csv-cleaning-project.git
+   git clone https://ahmedhamdy796.github.io
    cd faker-csv-cleaning-project
    ```
 
